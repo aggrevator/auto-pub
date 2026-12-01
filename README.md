@@ -1,0 +1,2 @@
+# auto-pub
+automation test
